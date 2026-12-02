@@ -1,6 +1,6 @@
 ---
 title: "Homer Resources"
-subtitle: "A Directory of 30 Free Apps, Reference Guides, and Document Collections for Blind and Low Vision Users"
+subtitle: "A Directory of 31 Free Apps, Reference Guides, and Document Collections for Blind and Low Vision Users"
 description: "A directory of Jamal Mazrui's free apps, reference guides, and document collections for blind and low-vision users."
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -30,6 +30,7 @@ lang: en
     - [Blind Presenters](#d-presenters)
     - [Blind Skills](#d-skills)
     - [Blind Vibe Coding](#d-vibecoding)
+    - [DbDo Library](#d-dbdolibrary)
     - [Described Tours](#d-describedtours)
     - [Homer Skills](#d-homerskills)
     - [Tech Training](#d-techtraining)
@@ -49,7 +50,7 @@ lang: en
 
 ## By the Numbers {#by-the-numbers}
 
-- 30 resources in 4 groups: collections, 5; directories, 14; tools, 10; development, 1.
+- 31 resources in 4 groups: collections, 5; directories, 15; tools, 10; development, 1.
 
 ## Introduction {#introduction}
 
@@ -195,6 +196,13 @@ year, and each heading linking straight to the audio or video.
 podcasts, videos, and research, each with its cost, platforms, and the evidence
 behind it.
 [Open][d-vibecoding].
+
+### DbDo Library {#d-dbdolibrary}
+
+16 free databases for DbDo, from talking books and accessibility guidelines to
+radio stations and a job search, each heading a direct download, with DbDo's
+spoken tutorials.
+[Open][d-dbdolibrary].
 
 ### Described Tours {#d-describedtours}
 
@@ -348,6 +356,7 @@ source code, kept in one folder and compiled into each app at build time.
 [d-presenters]: https://JamalMazrui.github.io/BlindPresenters/
 [d-skills]: https://JamalMazrui.github.io/BlindSkills/
 [d-vibecoding]: https://JamalMazrui.github.io/BlindVibeCoding/
+[d-dbdolibrary]: https://JamalMazrui.github.io/DbDoLibrary/
 [d-describedtours]: https://JamalMazrui.github.io/DescribedTours/
 [d-homerskills]: https://JamalMazrui.github.io/HomerSkills/
 [d-techtraining]: https://JamalMazrui.github.io/TechTraining/
