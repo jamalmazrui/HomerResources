@@ -34,7 +34,7 @@ lang: en
     - [Described Tours](#d-describedtours)
     - [Homer Skills](#d-homerskills)
     - [Tech Training](#d-techtraining)
-- [Homer Tools](#homer-tools)
+- [Homer Apps](#homer-apps)
     - [2htm](#t-2htm)
     - [bookFido](#t-bookfido)
     - [DbDo](#t-dbdo)
@@ -50,7 +50,7 @@ lang: en
 
 ## By the Numbers {#by-the-numbers}
 
-- 31 resources in 4 groups: collections, 5; directories, 15; tools, 10; development, 1.
+- 31 resources in 4 groups: collections, 5; directories, 15; apps, 10; development, 1.
 
 ## Introduction {#introduction}
 
@@ -59,7 +59,7 @@ software and reference material by a blind developer, for people who work by
 keyboard and screen reader.
 
 There are four kinds: collections of documents you download, directories you
-read on the web, tools you install, and the development kit the tools are
+read on the web, apps you install, and the development kit the apps are
 built on. Each kind has its own section below, and each section names the web
 page that holds the whole set.
 
@@ -224,7 +224,7 @@ ChatGPT, and other agents.
 25 sources in 20 topic categories, each linking straight to the presentation.
 [Open][d-techtraining].
 
-## Homer Tools {#homer-tools}
+## Homer Apps {#homer-apps}
 
 The apps do different jobs but are built the same way, on the
 [HomerDev](#v-homerdev) kit, which gives them consistent behavior and makes
@@ -244,7 +244,11 @@ start, **Announce** for what is new, its **own guide** for full reference,
 **Developer** for how it is built, **History** for changes, and **Hotkeys**
 for every keystroke.
 
-The web page for all of them is [Homer Tools][p-tools].
+Four of them -- DbDo, EdSharp, FileDir and HomerView -- work so much alike that
+they form the [Homer Suite][p-suite], which has a page of its own with each
+one's spoken tutorials.
+
+The web page for all of them is [Homer Apps][p-apps].
 
 ### 2htm {#t-2htm}
 
@@ -318,15 +322,15 @@ Microsoft Edge so that sign-ins apply.
 
 ## Homer Development {#homer-development}
 
-Every Homer Tool is now built on one kit rather than each carrying its own
-copy of the same code. That gives the tools consistent dialogs, keys, speech,
+Every Homer app is now built on one kit rather than each carrying its own
+copy of the same code. That gives the apps consistent dialogs, keys, speech,
 settings, logs, installers, and release steps, and makes them more reliable:
 a fix made once reaches all of them at the next build. Anyone building a
 Windows app for screen reader users is welcome to the same starting point.
 
 ### HomerDev {#v-homerdev}
 
-The Homer Development Kit: the shared C# and Python classes the tools are
+The Homer Development Kit: the shared C# and Python classes the apps are
 built on -- dialogs laid out in code rather than by mouse, speech through
 JAWS and NVDA, settings files, key names, logging, and paths -- with app
 templates, a generator for a new app, scripts that check, tidy, and release
@@ -339,7 +343,8 @@ source code, kept in one folder and compiled into each app at build time.
 [p-collections]: https://JamalMazrui.github.io/HomerCollections/
 [p-mybooks]: https://JamalMazrui.github.io/MyBooks/
 [p-directories]: https://JamalMazrui.github.io/HomerDirectories/
-[p-tools]: https://JamalMazrui.github.io/HomerTools/
+[p-apps]: https://JamalMazrui.github.io/HomerApps/
+[p-suite]: https://JamalMazrui.github.io/HomerSuite/
 [c-a11yai-zip]: https://github.com/JamalMazrui/A11yAI/archive/HEAD.zip
 [c-accessict-zip]: https://github.com/JamalMazrui/AccessICT/archive/HEAD.zip
 [c-apphelpguides-zip]: https://github.com/JamalMazrui/AppHelpGuides/archive/HEAD.zip
