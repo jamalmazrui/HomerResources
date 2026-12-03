@@ -139,7 +139,7 @@ running time, and IMDb rating.
 
 ### Blind Apps {#d-apps}
 
-198 apps and tools by 49 developers who are blind or have low vision, each
+204 apps and tools by 49 developers who are blind or have low vision, each
 with a one-sentence summary and its platform, technology, and any AI
 involved, plus statistics on the whole collection.
 [Open][d-apps].
