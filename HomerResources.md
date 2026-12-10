@@ -93,7 +93,7 @@ regulations, testing, and many other topics.
 
 ### App Help Guides {#c-apphelpguides}
 
-Publishers' own help documentation for 321 products, gathered into one
+Publishers' own help documentation for 369 products, gathered into one
 document each. A help site buries a short answer under
 banners and widgets, while one document has a single heading structure, a
 single search, and works offline.
@@ -107,8 +107,9 @@ JavaScript, C#, Git, SQL, and many other languages and tools.
 
 ### Podcast Directories {#c-podcastdirectories}
 
-Every public episode of 180 podcasts, more than 30,800 in all, as one web page
-per show. Episodes are grouped by season or year under headings, each title
+Every public episode of 140 podcasts and 39 old time radio dramas, more than
+43,900 in all, as one web page per show, and a catalog of more than 16,000
+free audiobooks. Episodes are grouped by season or year under headings, each title
 linking straight to the audio, with date, duration, guests, and a summary
 where the show gives one. Appendixes list every episode again by date, by
 title, and by guest, which a podcast app will not do.
@@ -125,7 +126,7 @@ The web page for all of them is [Homer Directories][p-directories].
 
 ### Accessibility Skills for AI Agents {#d-a11yskills}
 
-175 accessibility skills from 8 public GitHub repositories, written for AI
+191 accessibility skills from 9 public GitHub repositories, written for AI
 coding agents to read and follow, each with its full text, its license, and a
 link to its source.
 [Open][d-a11yskills].
@@ -192,14 +193,14 @@ year, and each heading linking straight to the audio or video.
 
 ### Blind Vibe Coding {#d-vibecoding}
 
-63 resources for building apps nonvisually with AI, from tools and guides to
+64 resources for building apps nonvisually with AI, from tools and guides to
 podcasts, videos, and research, each with its cost, platforms, and the evidence
 behind it.
 [Open][d-vibecoding].
 
 ### DbDo Library {#d-dbdolibrary}
 
-28 free databases for DbDo, from talking books and accessibility guidelines to
+30 free databases for DbDo, from talking books and accessibility guidelines to
 radio stations and a job search, each heading a direct download, with DbDo's
 spoken tutorials.
 [Open][d-dbdolibrary].
