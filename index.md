@@ -93,7 +93,7 @@ regulations, testing, and many other topics.
 
 ### App Help Guides {#c-apphelpguides}
 
-Publishers' own help documentation for 380 products, gathered into one
+Publishers' own help documentation for 385 products, gathered into one
 document each. A help site buries a short answer under
 banners and widgets, while one document has a single heading structure, a
 single search, and works offline.
@@ -140,7 +140,7 @@ running time, and IMDb rating.
 
 ### Blind Apps {#d-apps}
 
-214 apps and tools by 51 developers who are blind or have low vision, each
+216 apps and tools by 51 developers who are blind or have low vision, each
 with a one-sentence summary and its platform, technology, and any AI
 involved, plus statistics on the whole collection.
 [Open][d-apps].
