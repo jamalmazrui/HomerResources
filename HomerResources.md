@@ -93,7 +93,7 @@ regulations, testing, and many other topics.
 
 ### App Help Guides {#c-apphelpguides}
 
-Publishers' own help documentation for 385 products, gathered into one
+Publishers' own help documentation for 387 products, gathered into one
 document each. A help site buries a short answer under
 banners and widgets, while one document has a single heading structure, a
 single search, and works offline.
@@ -107,8 +107,8 @@ JavaScript, C#, Git, SQL, and many other languages and tools.
 
 ### Podcast Directories {#c-podcastdirectories}
 
-Every public episode of 140 podcasts and 39 old time radio dramas, more than
-43,900 in all, as one web page per show, and a catalog of more than 16,000
+Every public episode of 145 podcasts and 39 old time radio dramas, more than
+46,900 in all, as one web page per show, and a catalog of more than 16,000
 free audiobooks. Episodes are grouped by season or year under headings, each title
 linking straight to the audio, with date, duration, guests, and a summary
 where the show gives one. Appendixes list every episode again by date, by
@@ -200,7 +200,7 @@ behind it.
 
 ### DbDo Library {#d-dbdolibrary}
 
-31 free databases for DbDo, from talking books and accessibility guidelines to
+39 free databases for DbDo, from talking books and accessibility guidelines to
 radio stations and a job search, each heading a direct download, with DbDo's
 spoken tutorials.
 [Open][d-dbdolibrary].
