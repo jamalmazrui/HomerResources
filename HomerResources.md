@@ -222,7 +222,7 @@ ChatGPT, and other agents.
 
 ### Open Knowledge {#d-openknowledge}
 
-45 collections of English books, recordings, encyclopedias, textbooks, lessons,
+53 collections of English books, recordings, encyclopedias, textbooks, lessons,
 research, and public records that anyone may download, reuse, and share, even
 commercially, asking at most for credit or share-alike.
 [Open][d-openknowledge].
