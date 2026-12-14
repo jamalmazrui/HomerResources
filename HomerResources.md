@@ -1,6 +1,6 @@
 ---
 title: "Homer Resources"
-subtitle: "A Directory of 31 Free Apps, Reference Guides, and Document Collections for Blind and Low Vision Users"
+subtitle: "A Directory of 32 Free Apps, Reference Guides, and Document Collections for Blind and Low Vision Users"
 description: "A directory of Jamal Mazrui's free apps, reference guides, and document collections for blind and low-vision users."
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -33,6 +33,7 @@ lang: en
     - [DbDo Library](#d-dbdolibrary)
     - [Described Tours](#d-describedtours)
     - [Homer Skills](#d-homerskills)
+    - [Open Knowledge](#d-openknowledge)
     - [Tech Training](#d-techtraining)
 - [Homer Apps](#homer-apps)
     - [2htm](#t-2htm)
@@ -50,7 +51,7 @@ lang: en
 
 ## By the Numbers {#by-the-numbers}
 
-- 31 resources in 4 groups: collections, 5; directories, 15; apps, 10; development, 1.
+- 32 resources in 4 groups: collections, 5; directories, 16; apps, 10; development, 1.
 
 ## Introduction {#introduction}
 
@@ -219,6 +220,13 @@ books, and databases the Homer way, each a zip to download for Claude,
 ChatGPT, and other agents.
 [Open][d-homerskills].
 
+### Open Knowledge {#d-openknowledge}
+
+30 collections of English books, recordings, encyclopedias, textbooks, lessons,
+research, and public records that anyone may download, reuse, and share, even
+commercially, asking at most for credit or share-alike.
+[Open][d-openknowledge].
+
 ### Tech Training {#d-techtraining}
 
 1,167 free video and audio presentations on technology and accessibility, from
@@ -386,3 +394,4 @@ source code, kept in one folder and compiled into each app at build time.
 [t-urlcheck-setup]: https://github.com/JamalMazrui/urlCheck/releases/latest/download/urlCheck_setup.exe
 [t-urlfido]: https://github.com/JamalMazrui/urlFido
 [t-urlfido-setup]: https://github.com/JamalMazrui/urlFido/releases/latest/download/urlFido_setup.exe
+[d-openknowledge]: https://JamalMazrui.github.io/OpenKnowledge/
