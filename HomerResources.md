@@ -94,7 +94,7 @@ regulations, testing, and many other topics.
 
 ### App Help Guides {#c-apphelpguides}
 
-Publishers' own help documentation for 394 products, gathered into one
+Publishers' own help documentation for 407 products, gathered into one
 document each. A help site buries a short answer under
 banners and widgets, while one document has a single heading structure, a
 single search, and works offline.
