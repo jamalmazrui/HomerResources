@@ -94,7 +94,7 @@ regulations, testing, and many other topics.
 
 ### App Help Guides {#c-apphelpguides}
 
-Publishers' own help documentation for 405 products, gathered into one
+Publishers' own help documentation for 407 products, gathered into one
 document each. A help site buries a short answer under
 banners and widgets, while one document has a single heading structure, a
 single search, and works offline.
@@ -141,7 +141,7 @@ running time, and IMDb rating.
 
 ### Blind Apps {#d-apps}
 
-217 apps and tools by 51 developers who are blind or have low vision, each
+217 apps and tools by 52 developers who are blind or have low vision, each
 with a one-sentence summary and its platform, technology, and any AI
 involved, plus statistics on the whole collection.
 [Open][d-apps].
@@ -161,14 +161,14 @@ the whole collection.
 
 ### Blind Creators {#d-creators}
 
-152 people who author books, develop apps, or make presentations, merging
+154 people who author books, develop apps, or make presentations, merging
 Blind Authors, Blind Developers, and Blind Presenters so that each person
 appears once.
 [Open][d-creators].
 
 ### Blind Developers {#d-developers}
 
-51 software developers who are blind or have low vision, and the software
+52 software developers who are blind or have low vision, and the software
 each has built.
 [Open][d-developers].
 
@@ -181,7 +181,7 @@ travelers.
 
 ### Blind Presenters {#d-presenters}
 
-57 people who lead in podcasts, talks, video, broadcast, and film, from 2010
+58 people who lead in podcasts, talks, video, broadcast, and film, from 2010
 onward.
 [Open][d-presenters].
 
@@ -229,7 +229,7 @@ commercially, asking at most for credit or share-alike.
 
 ### Tech Training {#d-techtraining}
 
-1,167 free video and audio presentations on technology and accessibility, from
+1,237 free video and audio presentations on technology and accessibility, from
 25 sources in 20 topic categories, each linking straight to the presentation.
 [Open][d-techtraining].
 
