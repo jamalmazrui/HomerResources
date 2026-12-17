@@ -161,7 +161,7 @@ the whole collection.
 
 ### Blind Creators {#d-creators}
 
-154 people who author books, develop apps, or make presentations, merging
+155 people who author books, develop apps, or make presentations, merging
 Blind Authors, Blind Developers, and Blind Presenters so that each person
 appears once.
 [Open][d-creators].
@@ -181,7 +181,7 @@ travelers.
 
 ### Blind Presenters {#d-presenters}
 
-58 people who lead in podcasts, talks, video, broadcast, and film, from 2010
+59 people who lead in podcasts, talks, video, broadcast, and film, from 2010
 onward.
 [Open][d-presenters].
 
