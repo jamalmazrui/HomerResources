@@ -141,34 +141,34 @@ running time, and IMDb rating.
 
 ### Blind Apps {#d-apps}
 
-219 apps and tools by 54 developers who are blind or have low vision, each
+219 apps and tools by 55 developers who are blind or have low vision, each
 with a one-sentence summary and its platform, technology, and any AI
 involved, plus statistics on the whole collection.
 [Open][d-apps].
 
 ### Blind Authors {#d-authors}
 
-63 writers who are blind or have low vision, and 94 books they wrote on their
+66 writers who are blind or have low vision, and 97 books they wrote on their
 own, each available as electronic text or audio.
 [Open][d-authors].
 
 ### Blind Books {#d-books}
 
-110 books by 63 authors who are blind or have low vision, each with a
+114 books by 66 authors who are blind or have low vision, each with a
 one-sentence summary and its category, formats, and year, plus statistics on
 the whole collection.
 [Open][d-books].
 
 ### Blind Creators {#d-creators}
 
-157 people who author books, develop apps, or make presentations, merging
+161 people who author books, develop apps, or make presentations, merging
 Blind Authors, Blind Developers, and Blind Presenters so that each person
 appears once.
 [Open][d-creators].
 
 ### Blind Developers {#d-developers}
 
-54 software developers who are blind or have low vision, and the software
+55 software developers who are blind or have low vision, and the software
 each has built.
 [Open][d-developers].
 
