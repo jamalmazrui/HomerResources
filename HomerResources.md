@@ -94,7 +94,7 @@ regulations, testing, and many other topics.
 
 ### App Help Guides {#c-apphelpguides}
 
-Publishers' own help documentation for 410 products, gathered into one
+Publishers' own help documentation for 421 products, gathered into one
 document each. A help site buries a short answer under
 banners and widgets, while one document has a single heading structure, a
 single search, and works offline.
@@ -201,7 +201,7 @@ behind it.
 
 ### DbDo Library {#d-dbdolibrary}
 
-44 free databases for DbDo, from talking books and accessibility guidelines to
+43 free databases for DbDo, from talking books and accessibility guidelines to
 radio stations and a job search, each heading a direct download, with DbDo's
 spoken tutorials.
 [Open][d-dbdolibrary].
